@@ -1,0 +1,27 @@
+{
+  "name": "vechain-helloworld",
+  "version": "1.0.0",
+  "description": "A simple HelloWorld contract deployment on VeChain using Hardhat",
+  "main": "index.js",
+  "scripts": {
+    "build": "hardhat compile",
+    "deploy:testnet": "hardhat run scripts/deploy.ts --network vechainTestnet",
+    "deploy:mainnet": "hardhat run scripts/deploy.ts --network vechainMainnet",
+    "greet:testnet": "hardhat run scripts/read-greet.ts --network vechainTestnet",
+    "greet:mainnet": "hardhat run scripts/read-greet.ts --network vechainMainnet",
+    "test": "hardhat test"
+  },
+  "keywords": ["vechain", "hardhat", "solidity", "blockchain"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@types/node": "^20.0.0",
+    "hardhat": "^2.19.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
